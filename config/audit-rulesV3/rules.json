@@ -1,6 +1,6 @@
 {
-  "version": 44,
-  "lastUpdated": "2026-11-27",
+  "version": 45,
+  "lastUpdated": "2026-11-29",
   "rules": [
     {
       "id": "foreign-apple-mainboard-solder",
@@ -116,13 +116,6 @@
           "10534"
         ],
         "hasTips": false,
-        "exceptGroups": [
-          "gE",
-          "gD",
-          "gC",
-          "gB",
-          "gF"
-        ],
         "classifyConfIds": [
           "8196",
           "2322",
